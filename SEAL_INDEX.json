@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e252-winners-curse-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e252-winners-curse-2026-11-25/",
+   "decision_id": "fd_651ea173474a42699530b836",
+   "ip_flagged": 0,
+   "merkle_root": "383af59fc6e021f4696503c0d2be99ad6474115923beaf22ae86791591909519",
+   "seal_label": "OMEGA-000000204",
+   "seal_number": 204,
+   "sealed_at": "2026-11-25T11:41:34Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e252_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e252.verify.v1\", \"checks\": 36, \"passed\": 36, \"failed\": [], \"verdict\": \"PARTIAL\", \"hypotheses\": {\"H1_split_gt_G0\": \"SUPPORTED\", \"H3_split_gt_n"
+  }
+ }
+}

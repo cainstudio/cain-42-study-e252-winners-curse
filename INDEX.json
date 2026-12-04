@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e252-winners-curse-2026-11-25",
+  "seal": "OMEGA-000000204",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T11:41:34Z",
+  "sealed_merkle_root": "383af59fc6e021f4696503c0d2be99ad6474115923beaf22ae86791591909519",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
